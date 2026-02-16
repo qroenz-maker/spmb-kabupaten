@@ -1,0 +1,13 @@
+streamlit
+supabase
+pandas
+plotly
+geopy
+streamlit-folium
+folium
+reportlab
+requests
+openai
+python-dotenv
+redis
+
